@@ -2,9 +2,7 @@
 # Professional Portfolio | Abhijith S
 
 [![Live Demo](https://img.shields.io/badge/Demo-Live-brightgreen.svg)](https://abhijith7903.github.io/Portfolio/)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhijiths7903/)
-
 [![Resume](https://img.shields.io/badge/Resume-PDF-red.svg)](https://abhijith7903.github.io/Portfolio/ABHIJITH.%20S%20%5BRESUME%5D.pdf)
 
 A responsive professional portfolio showcasing my experience in **Application Support, SQL/PL-SQL, Oracle database operations, troubleshooting, and web development**.
