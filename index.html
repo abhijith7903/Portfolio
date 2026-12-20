@@ -1,150 +1,88 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="Portfolio of Abhijith S - Computer Science Graduate & Software Developer specializing in Web Technologies and Scalable Systems.">
-  <title>Abhijith S | Software Developer Portfolio</title>
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Abhijith S, Application Support Executive with experience in SQL, PL/SQL, Oracle databases, application support and web development." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Abhijith S | Application Support Executive & SQL Developer</title>
+
   <style>
     :root {
       --bg-dark: #0f172a;
       --bg-card: #1e293b;
-      --accent: #38bdf8; /* Modern Cyan */
+      --accent: #38bdf8;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
       --border: #334155;
     }
 
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background-color: var(--bg-dark);
+      font-family: Inter, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-dark);
       color: var(--text-main);
-      line-height: 1.6;
-      scroll-behavior: smooth;
+      line-height: 1.7;
     }
 
+    a { color: inherit; }
+
     header {
-      background: linear-gradient(180deg, #111827 0%, var(--bg-dark) 100%);
+      background: linear-gradient(
+        180deg, #111827 0%, var(--bg-dark) 100%
+      );
       text-align: center;
-      padding: 80px 20px;
+      padding: 76px 20px 68px;
       border-bottom: 1px solid var(--border);
     }
 
     h1 {
       font-size: clamp(2.5rem, 8vw, 4rem);
+      line-height: 1.15;
       margin: 0;
-      letter-spacing: -1px;
+      letter-spacing: -1.5px;
       background: linear-gradient(to right, #fff, var(--accent));
       -webkit-background-clip: text;
+      background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
+    .role {
+      color: var(--accent);
+      font-weight: 600;
+      margin: 14px 0 0;
+      font-size: 1.05rem;
+    }
+
     .subtitle {
-      font-size: 1.25rem;
+      font-size: 1.08rem;
       color: var(--text-muted);
-      margin-top: 10px;
-      max-width: 600px;
-      margin-inline: auto;
+      margin: 10px auto 0;
+      max-width: 720px;
     }
 
-    .section {
-      padding: 60px 20px;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    h2 {
-      font-size: 1.8rem;
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      gap: 15px;
-      margin-bottom: 30px;
-    }
-
-    h2::after {
-      content: "";
-      height: 1px;
-      flex-grow: 1;
-      background: var(--border);
-    }
-
-    /* Projects Grid */
-    .project-gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 20px;
-    }
-
-    .project-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      padding: 24px;
-      border-radius: 12px;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .project-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-
-    .project-card h3 {
-      margin-top: 0;
-      color: var(--text-main);
-    }
-
-    .publication-tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      background: rgba(56, 189, 248, 0.1);
-      color: var(--accent);
-      padding: 4px 10px;
-      border-radius: 4px;
-      margin-bottom: 15px;
-    }
-
-    .tech-stack {
-      margin-top: 20px;
-      font-family: 'Fira Code', monospace;
-      font-size: 0.8rem;
-      color: var(--accent);
-    }
-
-    /* Skills Visualization */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 15px;
-    }
-
-    .skill-item {
-      background: var(--bg-card);
-      padding: 12px 20px;
-      border-radius: 8px;
-      border-left: 3px solid var(--accent);
-      font-weight: 500;
-    }
-
-    /* Contact & Buttons */
     .contact-links {
       margin-top: 25px;
       display: flex;
       justify-content: center;
-      gap: 15px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
     .contact-links a {
       color: var(--text-main);
       text-decoration: none;
-      font-size: 0.9rem;
-      padding: 8px 20px;
+      font-size: .9rem;
+      padding: 8px 18px;
       border: 1px solid var(--border);
-      border-radius: 6px;
-      transition: 0.3s;
+      border-radius: 7px;
+      transition: .25s ease;
     }
 
     .contact-links a:hover {
@@ -153,106 +91,509 @@
       border-color: var(--accent);
     }
 
+    .section {
+      padding: 54px 20px;
+      max-width: 1040px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 1.65rem;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 0 0 25px;
+    }
+
+    h2::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--border);
+    }
+
+    p { margin-top: 0; }
+
+    .muted { color: var(--text-muted); }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 24px;
+      border-radius: 12px;
+    }
+
+    .experience-heading,
+    .education-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .experience-heading h3,
+    .education-heading h3,
+    .project-card h3 {
+      margin: 0;
+      color: var(--text-main);
+      font-size: 1.12rem;
+    }
+
+    .company,
+    .institution {
+      color: var(--accent);
+      font-weight: 600;
+      margin: 4px 0 14px;
+    }
+
+    .duration {
+      color: var(--text-muted);
+      font-size: .9rem;
+      white-space: nowrap;
+    }
+
+    ul {
+      padding-left: 21px;
+      margin-bottom: 0;
+    }
+
+    li { margin: 7px 0; }
+
+    .achievement-grid,
+    .project-gallery,
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .achievement {
+      background: rgba(56, 189, 248, .07);
+      border: 1px solid rgba(56, 189, 248, .25);
+      border-radius: 10px;
+      padding: 17px;
+    }
+
+    .achievement strong {
+      display: block;
+      color: var(--accent);
+      font-size: 1.55rem;
+    }
+
+    .achievement span {
+      color: var(--text-muted);
+      font-size: .88rem;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 23px;
+      border-radius: 12px;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .project-card p { color: var(--text-muted); }
+
+    .publication-tag {
+      display: inline-block;
+      font-size: .74rem;
+      background: rgba(56, 189, 248, .1);
+      color: var(--accent);
+      padding: 4px 9px;
+      border-radius: 5px;
+      margin-bottom: 13px;
+    }
+
+    .tech-stack {
+      margin-top: 17px;
+      color: var(--accent);
+      font-family: "Fira Code", Consolas, monospace;
+      font-size: .79rem;
+    }
+
+    .skill-group {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .skill-group h3 {
+      color: var(--accent);
+      margin: 0 0 9px;
+      font-size: 1rem;
+    }
+
+    .skill-group p {
+      color: var(--text-muted);
+      margin: 0;
+      font-size: .93rem;
+    }
+
+    .simple-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .simple-list p {
+      margin: 0;
+      padding: 13px 16px;
+      background: var(--bg-card);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+    }
+
     .cta-container {
       text-align: center;
-      margin-top: 50px;
+      padding-top: 25px;
+      padding-bottom: 65px;
     }
 
     .resume-btn {
       display: inline-block;
-      padding: 15px 40px;
+      padding: 13px 30px;
       background: var(--accent);
       color: var(--bg-dark);
       text-decoration: none;
       font-weight: 700;
       border-radius: 8px;
-      transition: 0.3s;
+      transition: .25s ease;
     }
 
     .resume-btn:hover {
       filter: brightness(1.1);
-      box-shadow: 0 10px 15px -3px rgba(56, 189, 248, 0.3);
+      box-shadow: 0 10px 22px rgba(56, 189, 248, .2);
     }
 
     footer {
       text-align: center;
-      padding: 40px;
+      padding: 28px 20px;
       color: var(--text-muted);
-      font-size: 0.8rem;
+      font-size: .83rem;
       border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 60px 18px 52px; }
+      .section { padding: 42px 18px; }
+      .card { padding: 19px; }
+      h2 { font-size: 1.4rem; }
     }
   </style>
 </head>
+
 <body>
 
   <header>
     <h1>Abhijith S</h1>
-    <p class="subtitle">Computer Science Engineer specializing in Full-Stack Development and Scalable Architectures</p>
+
+    <p class="role">
+      Application Support Executive | SQL &amp; PL/SQL
+    </p>
+
+    <p class="subtitle">
+      Computer Science graduate with professional experience in
+      application support, Oracle database operations, SQL/PL-SQL,
+      data validation and troubleshooting.
+    </p>
+
     <div class="contact-links">
       <a href="mailto:abhijithssivan2003@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/abhijiths7903/" target="_blank">LinkedIn</a>
-      <a href="https://github.com/abhijith7903" target="_blank">GitHub</a>
+
+      <a href="tel:+919074362813">Call</a>
+
+      <a href="https://www.linkedin.com/in/abhijiths7903/"
+         target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+      <a href="https://github.com/abhijith7903"
+         target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </header>
 
   <main>
+
+    <!-- PROFESSIONAL SUMMARY -->
     <section class="section">
       <h2>Professional Summary</h2>
+
       <p>
-        Recent Computer Science & Engineering graduate with a focus on building robust, user-centric web applications. 
-        Highly proficient in **Java, Python, and modern Web Stacks (LAMP)**. Demonstrated ability to transition 
-        academic research into published technical solutions. Passionate about leveraging **Data Structures & Algorithms** to optimize performance in entry-level engineering roles.
+        Computer Science graduate with 6 months of professional
+        experience as an Application Support Executive at Asirvad
+        Microfinance Limited. Skilled in backend account entry
+        processing, SQL/PL-SQL, Oracle database operations, data
+        validation and application troubleshooting. Experienced in
+        optimizing SQL queries and PL/SQL procedures, resolving data
+        discrepancies, maintaining database integrity and supporting
+        financial reporting and month-end closing activities.
+        Proficient in Oracle SQL Developer, PL/SQL Developer, MS Excel
+        and Google Sheets, with additional knowledge of Java, Python,
+        PHP and web technologies. Focused on reliable database
+        operations, accurate data processing and effective
+        collaboration across technical and business teams.
       </p>
     </section>
 
+    <!-- WORK EXPERIENCE -->
+    <section class="section">
+      <h2>Work Experience</h2>
+
+      <article class="card">
+
+        <div class="experience-heading">
+          <h3>Application Support Executive</h3>
+          <span class="duration">6 Months</span>
+        </div>
+
+        <p class="company">
+          Asirvad Microfinance Limited
+        </p>
+
+        <ul>
+          <li>
+            Performed backend account entries, database updates and
+            data validation using SQL/PL-SQL.
+          </li>
+
+          <li>
+            Optimized SQL queries and PL/SQL procedures, improving
+            query execution time by approximately 99%.
+          </li>
+
+          <li>
+            Resolved data discrepancies and maintained database
+            integrity in coordination with end-users, IT and
+            database teams.
+          </li>
+
+          <li>
+            Managed daily financial transactions, compliant records
+            and month-end closing processes.
+          </li>
+
+          <li>
+            Collaborated with auditors during quarterly reviews,
+            contributing to a 100% reduction in audit findings.
+          </li>
+
+          <li>
+            Tracked tickets, communications and reports using
+            MS Outlook, Excel and Google Sheets.
+          </li>
+        </ul>
+
+      </article>
+
+      <div class="achievement-grid" style="margin-top:16px">
+
+        <div class="achievement">
+          <strong>~99%</strong>
+          <span>Improvement in query execution time</span>
+        </div>
+
+        <div class="achievement">
+          <strong>100%</strong>
+          <span>Reduction in audit findings</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
     <section class="section">
       <h2>Key Projects</h2>
+
       <div class="project-gallery">
+
         <article class="project-card">
-          <span class="publication-tag">Published: IJSREM (March 2025)</span>
+
+          <span class="publication-tag">
+            IJSREM · Vol. 09, Issue 03 · March 2025
+          </span>
+
           <h3>Global Native Connect</h3>
-          <p>Developed a localized web platform to bridge communication gaps via native language integration. Engineered optimized MySQL queries for real-time data handling.</p>
-          <div class="tech-stack">PHP • JavaScript • MySQL • XAMPP</div>
+
+          <p>
+            Developed a multilingual web platform enabling
+            cross-language user communication. Built responsive
+            user interfaces and integrated a MySQL database using
+            PHP to support platform functionality.
+          </p>
+
+          <div class="tech-stack">
+            PHP · JavaScript · HTML5 · CSS3 · MySQL · XAMPP
+          </div>
+
         </article>
-        
+
         <article class="project-card">
-          <span class="publication-tag">Published: IJSREM (July 2024)</span>
-          <h3>Hospital Pre-Booking System</h3>
-          <p>Architected a healthcare scheduling system that reduced administrative overhead by 40%. Implemented secure CRUD operations for sensitive patient data.</p>
-          <div class="tech-stack">PHP • HTML5 • CSS3 • SQL</div>
+
+          <span class="publication-tag">
+            IJSREM · Vol. 08, Issue 07 · July 2024
+          </span>
+
+          <h3>Hospital Pre-Booking &amp; Management System</h3>
+
+          <p>
+            Engineered a web application for appointment booking
+            and secure patient record handling. Implemented CRUD
+            features, optimized SQL queries and automated
+            administrative workflows.
+          </p>
+
+          <div class="tech-stack">
+            PHP · JavaScript · HTML5 · CSS3 · MySQL · XAMPP
+          </div>
+
         </article>
+
       </div>
     </section>
 
+    <!-- TECHNICAL SKILLS -->
     <section class="section">
-      <h2>Technical Arsenal</h2>
+      <h2>Technical Skills</h2>
+
       <div class="skills-grid">
-        <div class="skill-item">Web: HTML/CSS/JS/PHP</div>
-        <div class="skill-item">Languages: C, C++, Java, Python</div>
-        <div class="skill-item">Database: SQL / MySQL</div>
-        <div class="skill-item">Version Control: Git / GitHub</div>
-        <div class="skill-item">Infrastructure: AWS (Basics)</div>
-        <div class="skill-item">Cybersecurity Basics</div>
+
+        <div class="skill-group">
+          <h3>Databases</h3>
+          <p>
+            SQL, PL/SQL, Oracle DB, MySQL, RDBMS,
+            Data Validation
+          </p>
+        </div>
+
+        <div class="skill-group">
+          <h3>Programming &amp; Web</h3>
+          <p>
+            Java, Python, C, C++, PHP, JavaScript,
+            HTML5, CSS3, Next.js, REST APIs
+          </p>
+        </div>
+
+        <div class="skill-group">
+          <h3>Database &amp; Development Tools</h3>
+          <p>
+            Oracle SQL Developer, PL/SQL Developer,
+            Git, GitHub, VS Code
+          </p>
+        </div>
+
+        <div class="skill-group">
+          <h3>Productivity Tools</h3>
+          <p>
+            MS Office, MS Outlook, Excel, Google Sheets
+          </p>
+        </div>
+
+        <div class="skill-group">
+          <h3>Professional Skills</h3>
+          <p>
+            Application Support, Troubleshooting,
+            Documentation, SLA Tracking, Problem-Solving,
+            Team Collaboration
+          </p>
+        </div>
+
       </div>
     </section>
 
+    <!-- EDUCATION -->
     <section class="section">
-      <h2>Certifications</h2>
-      <div class="skills-grid" style="grid-template-columns: 1fr;">
-        <p style="margin: 5px 0;">⚡ <strong>AI & Machine Learning</strong> — IIT Varanasi</p>
-        <p style="margin: 5px 0;">⚡ <strong>Cyber Security & Ethical Hacking</strong> — Techmaghi, Kochi</p>
-        <p style="margin: 5px 0;">⚡ <strong>Web Development with AI & AWS</strong> — IEDC NCERC</p>
+      <h2>Education</h2>
+
+      <div class="simple-list">
+
+        <p>
+          <strong>
+            B.Tech – Computer Science &amp; Engineering
+          </strong><br>
+          Nehru College of Engineering and Research Centre,
+          Thrissur · 2021–2025 · CGPA: 7.76/10
+        </p>
+
+        <p>
+          <strong>
+            Higher Secondary – Computer Science
+          </strong><br>
+          PMG HSS, Palakkad · 2021 · 96%
+        </p>
+
+        <p>
+          <strong>SSLC – 10th Standard</strong><br>
+          St. Thomas HSS, Palakkad · 2019 · 98%
+        </p>
+
       </div>
     </section>
 
-    <div class="section cta-container">
-      <a href="https://abhijith7903.github.io/portfolio/ABHIJITH S__RESUME.pdf" class="resume-btn" target="_blank">Download Resume</a>
-      <p style="margin-top: 20px; color: var(--text-muted);">Located in Palakkad, Kerala | Open to Relocation</p>
-    </div>
+    <!-- CERTIFICATIONS -->
+    <section class="section">
+      <h2>Certifications &amp; Activities</h2>
+
+      <div class="simple-list">
+
+        <p>
+          <strong>AI &amp; Machine Learning</strong>
+          — IIT Varanasi
+        </p>
+
+        <p>
+          <strong>Web Development with AI &amp; AWS</strong>
+          — IEDC NCERC
+        </p>
+
+        <p>
+          <strong>Cyber Security &amp; Ethical Hacking</strong>
+          — Techmaghi
+        </p>
+
+        <p>
+          <strong>Activities &amp; Memberships:</strong>
+          National Service Scheme (NSS), IEEE
+        </p>
+
+        <p>
+          <strong>Languages:</strong>
+          English, Malayalam, Tamil, Hindi
+        </p>
+
+      </div>
+    </section>
+
+    <!-- RESUME AND CONTACT -->
+    <section class="section cta-container">
+
+      <a
+        href="ABHIJITH.%20S%20%5BRESUME%5D.pdf"
+        class="resume-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Download Resume
+      </a>
+
+      <p class="muted" style="margin-top:18px">
+        Palakkad, Kerala, India · Open to Relocation
+      </p>
+
+    </section>
+
   </main>
 
   <footer>
-    <p>&copy; 2025 Abhijith S. Built with clean code & modern CSS.</p>
+    <p>
+      &copy; 2026 Abhijith S.
+      Built with clean code and modern CSS.
+    </p>
   </footer>
 
 </body>
